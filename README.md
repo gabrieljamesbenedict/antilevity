@@ -3,34 +3,39 @@
 [![Build APK](https://github.com/gabrieljamesbenedict/antilevity/actions/workflows/build-apk.yml/badge.svg)](https://github.com/gabrieljamesbenedict/antilevity/actions/workflows/build-apk.yml)
 [![Latest Release](https://img.shields.io/github/v/release/gabrieljamesbenedict/antilevity)](https://github.com/gabrieljamesbenedict/antilevity/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
-[![Android 12+](https://img.shields.io/badge/Android-12%2B%20(API%2031)-3DDC84?logo=android&logoColor=white)](https://developer.android.com/about/versions/12)
+[![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](https://developer.android.com/about/versions/oreo)
 
-A lightweight, pure Kotlin Android `WebView` wrapper for [Google Antigravity Remote](https://antigravity.google.com/remote), built for devices running **Android 12 (API 31)+**.
+A simple mobile wrapper for **Google Antigravity** on Android devices below version 14 (**Android 8.0 and up**).
 
-> **Disclaimer:** Antilevity is an unofficial wrapper created for personal compatibility with older Android versions (such as Android 12/13) and is not affiliated with or endorsed by Google.
+> **Disclaimer:** Antilevity is an unofficial wrapper created for compatibility with older Android versions and is not affiliated with or endorsed by Google.
 
 ## Why?
 
-When an official mobile app raises its minimum Android version beyond what a device still receives updates for, Antilevity provides a minimal, standalone APK that wraps the web app directly using Android's up-to-date System WebView—without extra frameworks, bloat, or bundled JS runtimes.
+When an official mobile app stops supporting older Android versions, Antilevity lets you keep using Google Antigravity's web version as a standalone app on your phone—without needing a newer OS or extra bloat.
 
 ## Features
 
-- Full-screen, hardware-accelerated `WebView` loading `https://antigravity.google.com/remote`
-- Edge-to-edge system bar inset handling with light and dark theme support
-- Persistent cookies (`CookieManager`) and DOM storage so sessions stay signed in
-- In-app navigation for `antigravity.google.com` and Google auth domains; external links open in your default browser
-- System back button navigates WebView history before exiting the app
-- File upload support (`onShowFileChooser`)
+- Full-screen access to `https://antigravity.google.com/remote`
+- Clean edge-to-edge layout with light and dark mode support
+- Keeps you signed in between sessions
+- Opens Google sign-in inside the app and sends external links to your default browser
+- Back button navigates page history before closing the app
+- File upload support
 - Thin top loading progress bar
-- State preserved across screen rotation and configuration changes
+- Doesn't reload when you rotate your phone
 
 ## Download & Install
 
 1. Go to the [Releases](https://github.com/gabrieljamesbenedict/antilevity/releases/latest) page.
 2. Download the latest `Antilevity-v*.apk` file.
-3. Open the APK on your Android 12+ device and allow installation from your browser/file manager if prompted.
+3. Open the APK on your Android 8.0+ device and allow installation from your browser or file manager if prompted.
 
-> **Note:** Release APKs are currently debug-signed builds compiled automatically by GitHub Actions. If you reinstall a differently signed build later, uninstall the previous version first.
+> **Note:** If a future update won't install over the old version, uninstall the old app first and install the new one.
+
+## Troubleshooting
+
+- **Page looks broken or won't load:** Make sure **Android System WebView** is updated from the Google Play Store. *(Android 8 and 9 stopped receiving Chrome/WebView updates at version 138, though the app still runs fine on them.)*
+- **Google Sign-In won't work:** Google sometimes blocks sign-ins inside wrapper apps. If this happens on your device, please open an issue.
 
 ## App Details
 
@@ -38,7 +43,7 @@ When an official mobile app raises its minimum Android version beyond what a dev
 | --- | --- |
 | **App Name** | Antilevity |
 | **Package ID** | `com.gabrieljamesbenedict.antilevity` |
-| **Min SDK** | 31 (Android 12) |
+| **Min SDK** | 26 (Android 8.0) |
 | **Target / Compile SDK** | 35 (Android 15) |
 | **Start URL** | `https://antigravity.google.com/remote` |
 | **Stack** | Kotlin, AndroidX, `WebView`, Gradle (Kotlin DSL) |
@@ -48,7 +53,7 @@ When an official mobile app raises its minimum Android version beyond what a dev
 ### GitHub Actions (Recommended)
 
 - Every push and pull request targeting `main` or `dev` builds a debug APK and uploads it as an Actions artifact (`Antilevity-debug-apk`).
-- Pushing a version tag matching `v*` (e.g., `v0.1.0`) automatically builds the APK and publishes a GitHub Release with `Antilevity-v*.apk` attached.
+- Pushing a version tag matching `v*` (e.g., `v0.2.0`) automatically builds the APK and publishes a GitHub Release with `Antilevity-v*.apk` attached.
 
 ### Local Build (Optional)
 
@@ -58,11 +63,6 @@ No Android Studio is required if you have JDK 21, Gradle, and the Android SDK co
 use-java 21
 gradle assembleDebug
 ```
-
-## Troubleshooting
-
-- **Rendering issues:** Make sure **Android System WebView** is updated from the Google Play Store.
-- **Google Sign-In blocked (`disallowed_useragent`):** Some Google OAuth flows restrict embedded WebViews. If you encounter this on your device, please open an issue.
 
 ## License
 
