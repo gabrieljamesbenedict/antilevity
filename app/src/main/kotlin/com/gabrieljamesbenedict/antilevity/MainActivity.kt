@@ -1,4 +1,4 @@
-package com.antilevity.app
+package com.gabrieljamesbenedict.antilevity
 
 import android.annotation.SuppressLint
 import android.content.Intent

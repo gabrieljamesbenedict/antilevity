@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.antilevity.app"
+    namespace = "com.gabrieljamesbenedict.antilevity"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.antilevity.app"
+        applicationId = "com.gabrieljamesbenedict.antilevity"
         minSdk = 31
         targetSdk = 35
         versionCode = 1

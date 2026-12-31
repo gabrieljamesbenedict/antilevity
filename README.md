@@ -6,7 +6,7 @@ Built without Android Studio, Node.js, or Capacitor — APKs are compiled via Gi
 
 ## Details
 
-- **Package ID:** `com.antilevity.app`
+- **Package ID:** `com.gabrieljamesbenedict.antilevity`
 - **Min SDK:** 31 (Android 12)
 - **Target / Compile SDK:** 35
 - **Start URL:** `https://antigravity.google.com/remote`
