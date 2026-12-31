@@ -23,6 +23,7 @@ class MainActivity : AppCompatActivity() {
 
     private lateinit var webView: WebView
     private lateinit var progressBar: ProgressBar
+    private lateinit var appUpdater: AppUpdater
     private var filePathCallback: ValueCallback<Array<Uri>>? = null
 
     private val fileChooserLauncher = registerForActivityResult(
@@ -136,6 +137,9 @@ class MainActivity : AppCompatActivity() {
         } else {
             webView.loadUrl(START_URL)
         }
+
+        appUpdater = AppUpdater(this)
+        appUpdater.checkForUpdates()
     }
 
     override fun onSaveInstanceState(outState: Bundle) {
@@ -155,6 +159,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     override fun onDestroy() {
+        appUpdater.shutdown()
         CookieManager.getInstance().flush()
         webView.destroy()
         super.onDestroy()

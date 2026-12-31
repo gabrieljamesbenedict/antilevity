@@ -23,6 +23,7 @@ When an official mobile app stops supporting older Android versions, Antilevity 
 - File upload support
 - Thin top loading progress bar
 - Doesn't reload when you rotate your phone
+- Built-in update checker that downloads and verifies new releases from GitHub
 
 ## Download & Install
 
@@ -30,7 +31,7 @@ When an official mobile app stops supporting older Android versions, Antilevity 
 2. Download the latest `Antilevity-v*.apk` file.
 3. Open the APK on your Android 8.0+ device and allow installation from your browser or file manager if prompted.
 
-> **Note:** If a future update won't install over the old version, uninstall the old app first and install the new one.
+> **Note:** Starting with **v0.3.0**, releases are signed with a persistent release key so future updates install smoothly in-place without losing your session. If you're coming from **v0.2.1 or older**, uninstall the old app once before installing v0.3.0.
 
 ## Troubleshooting
 
