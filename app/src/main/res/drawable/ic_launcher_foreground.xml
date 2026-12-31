@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft hovering shadow -->
+    <path
+        android:fillColor="#263445"
+        android:pathData="M43,82.5 a11,1.6 0,1 0,22 0 a11,1.6 0,1 0,-22 0" />
+
+    <!-- Top-left facet (magenta to coral) -->
+    <path android:pathData="M54,23 L35,54 L54,59 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="54"
+                android:endY="59"
+                android:startX="35"
+                android:startY="23"
+                android:type="linear">
+                <item
+                    android:color="#FFFF2EA6"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FFFF5E62"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Top-right facet (gold to warm orange-coral) -->
+    <path android:pathData="M54,23 L73,54 L54,59 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="73"
+                android:endY="59"
+                android:startX="54"
+                android:startY="23"
+                android:type="linear">
+                <item
+                    android:color="#FFFFB800"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FFFF5733"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Bottom-left facet (royal blue to deep cobalt) -->
+    <path android:pathData="M35,54 L54,59 L54,77 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="54"
+                android:endY="77"
+                android:startX="35"
+                android:startY="54"
+                android:type="linear">
+                <item
+                    android:color="#FF2563EB"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FF1D4ED8"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Bottom-right facet (electric cyan to sky blue) -->
+    <path android:pathData="M73,54 L54,59 L54,77 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="54"
+                android:endY="77"
+                android:startX="73"
+                android:startY="54"
+                android:type="linear">
+                <item
+                    android:color="#FF06B6D4"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FF3B82F6"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+</vector>
